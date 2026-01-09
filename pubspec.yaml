@@ -1,0 +1,52 @@
+name: flexifit # Changed from login_app to match your dissertation project
+description: "Analysis of effectiveness of mobile health apps in promoting physical activity."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_generative_ai: ^0.4.0
+  fl_chart: ^0.66.0
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.2
+  permission_handler: ^11.3.0
+  pedometer: ^4.0.1
+  sqflite: ^2.4.1
+  path: ^1.9.1
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  # Move these here so they are only used during development
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  # IMPORTANT: Register your assets folder here
+  assets:
+    - assets/logo.png
+
+# Configuration for App Icon
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png"
+  adaptive_icon_background: "#ffffff" # Your brand color
+  adaptive_icon_foreground: "assets/logo.png"
+  min_sdk_android: 21
+
+# Configuration for Splash Screen
+flutter_native_splash:
+  color: "#ffffff" # Background color
+  image: assets/logo.png
+  android_12:
+    image: assets/logo.png
+    color: "#ffffff"
